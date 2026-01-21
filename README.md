@@ -6,6 +6,8 @@ Um aplicativo de jogo de festa desenvolvido em Flutter para animar suas reuniõe
 
 Bebedeira com Amigos é um drinking game interativo que oferece uma experiência dinâmica com cartas de diferentes categorias e níveis de dificuldade. O aplicativo conta com uma interface moderna e intuitiva, com animações fluidas e um sistema de cartas que podem ser reveladas através de interação táctil.
 
+video demonstrativo: https://youtube.com/shorts/S87SmhdTO08?feature=share
+
 ## Características
 
 ### Categorias de Jogo
